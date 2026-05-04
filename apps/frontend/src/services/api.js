@@ -24,7 +24,19 @@ class ApiClient {
 
     try {
       const response = await fetch(url, config)
-      const data = await response.json()
+      // 👇 Validar si hay contenido en la respuesta
+      const contentType = response.headers.get('content-type')
+
+      let data = null
+
+      if (contentType && contentType.includes('application/json')) {
+        data = await response.json()
+      } else {
+        // Opcional: leer como texto si no es JSON
+        const text = await response.text()
+        data = text || null
+      }
+
 
       if (!response.ok) {
         throw new Error(data.error || `Error ${response.status}: ${response.statusText}`)

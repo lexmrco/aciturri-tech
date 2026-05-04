@@ -1,0 +1,67 @@
+@use '@/styles/globals' as *;
+
+.confirm-modal {
+  position: fixed;
+  inset: 0;
+
+  z-index: 2000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.5);
+  }
+
+  &__content {
+    position: relative;
+
+    width: 400px;
+    max-width: 90%;
+
+    padding: $spacing__24;
+
+    background: $color__white;
+    border-radius: $border-radius__12;
+
+    z-index: 1;
+  }
+
+  &__title {
+    margin-bottom: $spacing__12;
+  }
+
+  &__message {
+    margin-bottom: $spacing__24;
+    color: $color__mid-grey;
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: $spacing__12;
+  }
+
+  &__button {
+    padding: $spacing__8 $spacing__16;
+
+    border: none;
+    border-radius: $border-radius__4;
+
+    cursor: pointer;
+
+    &--secondary {
+      background: $color__light-grey;
+      color: $color__black;
+    }
+
+    &--danger {
+      background: $color__danger;
+      color: $color__white;
+    }
+  }
+}
