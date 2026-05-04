@@ -1,13 +1,14 @@
-@use './abstracts/variables' as *;
-@use './abstracts/colors' as *;
-@use './base/_typography' as *;
-@use './base/_reset.scss';
-@use './layout/_grid.scss';
-@use './pages/_products.scss';
+@use '@/styles/globals' as *;
+@use './base/reset';
+@use './layout/grid';
+@use './pages/products';
 
-body { 
-  font-family: $font-family__base; 
-  background: $color__lighter-grey; 
-  color: $color__black; 
+body {
+  font-family: $font-family__base;
+  background: $color__lighter-grey;
+  color: $color__black;
 }
-.app__header { margin-bottom: $spacing__16; }
+
+.app__header {
+  margin-bottom: $spacing__16;
+}

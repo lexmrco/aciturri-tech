@@ -1,0 +1,111 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Mouse Inalámbrico",
+      "category": "Periféricos",
+      "price": 19.99,
+      "image": "https://placehold.co/300x150"
+    },
+    {
+      "id": 2,
+      "name": "Teclado Mecánico",
+      "category": "Periféricos",
+      "price": 59.5,
+      "image": "https://placehold.co/600x200"
+    },
+    {
+      "id": 3,
+      "name": "Monitor 24\"",
+      "category": "Monitores",
+      "price": 129.99,
+      "image": "https://placehold.co/300x450"
+    },
+    {
+      "id": 4,
+      "name": "Auriculares Bluetooth",
+      "category": "Audio",
+      "price": 79.99,
+      "image": "https://placehold.co/300x200"
+    },
+    {
+      "id": 5,
+      "name": "Webcam HD",
+      "category": "Periféricos",
+      "price": 45,
+      "image": "https://placehold.co/300x200"
+    },
+    {
+      "id": 6,
+      "name": "Pantalla Samsung 24 Pulgadas",
+      "category": "Monitores",
+      "price": 145.25,
+      "image": "https://placehold.co/300x200",
+      "enabled": true,
+      "createdAt": "2026-05-04T17:24:13.459Z",
+      "createdBy": "alex",
+      "updatedAt": null,
+      "updatedBy": null
+    },
+    {
+      "id": 7,
+      "name": "Pantalla LG 24 Pulgadas",
+      "category": "Monitores",
+      "price": 132.25,
+      "image": "https://placehold.co/300x200",
+      "enabled": true,
+      "createdAt": "2026-05-04T17:24:33.350Z",
+      "createdBy": "alex",
+      "updatedAt": null,
+      "updatedBy": null
+    },
+    {
+      "id": 8,
+      "name": "Pantalla LG 20 Pulgadas",
+      "category": "Monitores",
+      "price": 120.25,
+      "image": "https://placehold.co/300x200",
+      "enabled": true,
+      "createdAt": "2026-05-04T17:24:48.542Z",
+      "createdBy": "alex",
+      "updatedAt": null,
+      "updatedBy": null
+    },
+    {
+      "id": 9,
+      "name": "Pantalla Samsung 20 Pulgadas",
+      "category": "Monitores",
+      "price": 118.25,
+      "image": "https://placehold.co/300x200",
+      "enabled": true,
+      "createdAt": "2026-05-04T17:25:21.403Z",
+      "createdBy": "alex",
+      "updatedAt": null,
+      "updatedBy": null
+    },
+    {
+      "id": 10,
+      "name": "Teclado Inalámbrico",
+      "category": "Periféricos",
+      "price": 77.25,
+      "image": "https://placehold.co/300x200",
+      "enabled": true,
+      "createdAt": "2026-05-04T17:28:07.509Z",
+      "createdBy": "alex",
+      "updatedAt": null,
+      "updatedBy": null
+    },
+    {
+      "id": 11,
+      "name": "Teclado Inalámbrico viejo",
+      "category": "Periféricos",
+      "price": 37.25,
+      "image": "https://placehold.co/300x200",
+      "enabled": false,
+      "createdAt": "2026-05-04T17:29:12.093Z",
+      "createdBy": "alex",
+      "updatedAt": "2026-05-04T17:29:42.109Z",
+      "updatedBy": "system"
+    }
+  ]
+}

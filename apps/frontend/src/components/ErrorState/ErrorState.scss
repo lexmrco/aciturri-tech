@@ -1,0 +1,49 @@
+@use '@/styles/globals' as *;
+
+.error-state {
+  padding: $spacing__32;
+  color: $color__mid-grey;
+}
+
+.error-state__icon {
+  display: block;
+  margin-bottom: $spacing__16;
+
+  color: $color__accent-red;
+}
+
+.error-state__title {
+  @include headline-small();
+
+  color: $color__black;
+
+  margin-bottom: $spacing__12;
+}
+
+.error-state__message {
+  @include body-medium();
+
+  color: $color__mid-grey;
+
+  margin-bottom: $spacing__20;
+}
+
+.error-state__button {
+  padding: $spacing__12 $spacing__20;
+
+  border: none;
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  background-color: $color__danger;
+  color: $color__white;
+
+  @include body-medium();
+
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: darken($color__danger, 8%);
+  }
+}

@@ -1,6 +1,4 @@
-@use '../../styles/abstracts/variables' as *;
-@use '../../styles/abstracts/colors' as *;
-@use '../../styles/base/_typography' as *;
+@use '@/styles/globals' as *;
 
 .stat-card {
   display: flex;

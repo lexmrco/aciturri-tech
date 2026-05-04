@@ -3,8 +3,7 @@
     <Navbar />
     <main class="app__main">
       <section class="app__content">
-        <DashboardView v-if="navigationStore.currentView === 'dashboard'" />
-        <ProductsView v-else-if="navigationStore.currentView === 'products'" />
+        <router-view />
       </section>
     </main>
   </div>
@@ -13,12 +12,8 @@
 <script setup>
 import { onMounted } from 'vue'
 import Navbar from './components/Navbar/Navbar.vue'
-import DashboardView from './views/dashboardView.vue'
-import ProductsView from './views/productsView.vue'
-import { useNavigationStore } from './stores/navigation'
 import { useProductsStore } from './stores/products'
 
-const navigationStore = useNavigationStore()
 const productsStore = useProductsStore()
 
 onMounted(() => {
